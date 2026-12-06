@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<title>For Shan 🌷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Dancing+Script:wght@600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="flash" aria-hidden="true"></div>
+
+<!-- 0. LOADER: a sealed love letter -->
+<main id="loader" class="screen show">
+  <div class="stage" id="stage">
+    <div class="env" id="env">
+      <div class="env-back"></div>
+      <div class="peek"></div>
+      <div class="env-front"></div>
+      <div class="flap"></div>
+      <button class="seal" id="seal" type="button" disabled aria-label="Open the letter">♥</button>
+    </div>
+  </div>
+  <p id="ltext" class="ltext">sealing it with love… <span id="pct">0%</span></p>
+  <div class="bar" aria-hidden="true"><i id="barfill"></i></div>
+</main>
+
+<!-- 1. LOGIN: the letter -->
+<main id="login" class="screen">
+  <div class="tilt" id="tilt">
+  <form id="form" class="paper" autocomplete="off">
+    <span class="tape" aria-hidden="true"></span>
+    <p class="dear">dear shan,</p>
+    <h1>who loves u more??</h1>
+    <p class="sub">( barry or barry )</p>
+    <input id="answer" type="text" enterkeyhint="go" autocapitalize="off" autocorrect="off"
+           spellcheck="false" placeholder="write his name here…" aria-label="Write his name">
+    <p id="msg" class="msg" role="status"></p>
+    <div class="sendrow">
+      <button type="submit" class="send" aria-label="Seal and send">♥</button>
+      <span class="sendlbl">seal it &amp; send 💋</span>
+    </div>
+    <p class="ps">p.s. no cheating 😌</p>
+    <svg class="doodle" viewBox="0 0 60 100" aria-hidden="true">
+      <path d="M30 96 C30 78 29 60 30 42" fill="none" stroke="#6f9a4e" stroke-width="3" stroke-linecap="round"/>
+      <path d="M30 80 C18 80 12 72 10 64 C20 64 28 70 30 80Z" fill="#8bb866"/>
+      <path d="M30 44 C19 42 17 26 21 16 L27 24 L30 13 L33 24 L39 16 C43 26 41 42 30 44Z" fill="#e0537a"/>
+    </svg>
+  </form>
+  </div>
+</main>
+
+<!-- 2. FLOWERS POP + GOOD GIRL -->
+<section id="bloom" class="screen" aria-live="polite">
+  <h2 id="goodgirl">good girl 😁</h2>
+</section>
+
+<!-- 3. TULIP CAPTION + TYPED ENDING -->
+<h2 id="caption" class="caption" aria-live="polite">flowers for u hermosa 💕🫶</h2>
+<p id="typed" class="typed" aria-live="polite"><span id="typedText"></span><span class="cursor">|</span></p>
+<div id="hearts" aria-hidden="true"></div>
+
+<button id="sound" class="sound" aria-label="Toggle music" title="Music on/off">🔊</button>
+<audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+
+<script src="js/fx.js"></script>
+<script src="js/tulips.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+</body></html>
